@@ -1,0 +1,340 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html{
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden; 
+}
+
+body{
+    background: linear-gradient(rgb(0,0,0,0.6),orangered),url(../Images/Delicious\ Fast\ Food\ Feast.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+img{
+    max-width: 100%;
+}
+
+/*header*/
+
+header{
+    background-color: rgba(0, 0, 0, 0.664);
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 85px;
+    padding: 8px 25px;
+    z-index: 1000;
+}
+
+.divlogo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    height: 80px;
+}
+
+.titrelogo{
+    color: blue;
+    margin-left: 5px;
+}
+
+.titrelogo2{
+    color: orangered;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    transition: 0.2s;
+}
+
+a:hover, .active{
+    color: blue;
+}
+
+.lien_contact{
+    background-color: orangered;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-right: 50px;
+    margin-left: 0px;
+}
+
+.lien_contact:hover{
+    color: white;
+}
+
+/*Main*/
+
+main{
+    margin: 150px 130px 0px 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titrelogo4{
+    text-align: center;
+    color: white;
+    -webkit-text-stroke: 1px blue;
+}
+
+.titrelogo5{
+    text-align: center;
+    color: white;
+    -webkit-text-stroke: 1px orangered;
+}
+
+.sect1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.divmain{
+    background-color: rgba(0, 0, 0, 0.637);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.p2{
+    color: white;
+    text-align: center;
+    font-size: 26px;
+}
+
+/*hamburger*/
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+
+/* MENU HAMBURGER */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 4px;
+    background-color: orangered;
+    margin: 6px 0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Animation du hamburger */
+.menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/*Adaptation*/
+
+@media (max-width: 820px) {
+
+    header{
+        height: 70px;
+        padding: 5px 2px;
+    }
+
+     .logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .titrelogo {
+        font-size: 24px;
+    }
+
+    .menu-toggle span {
+        width: 30px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .lien_contact{
+        margin-left: 30px;
+    }
+
+      /* Menu déroulant */
+    .divlink {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: black;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        padding: 15px 0 25px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    }
+
+    .divlink.active {
+        display: flex;
+    }
+
+    .divlink li {
+        width: 100%;
+        text-align: center;
+        padding: 13px;
+    }
+
+    .divlink a {
+        margin: 0;
+        font-size: 17px;
+    }
+
+    .lien_contact {
+        display: inline-block;
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .sect1{
+            display: inline-block;
+    }
+
+    header{
+        height: 50px;
+        padding: 3px 1px;
+    }
+
+     .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .titrelogo {
+        font-size: 12px;
+    }
+
+    .menu-toggle span {
+        width: 23px;
+    }
+
+    .sect1{
+        display: inline-block;
+        margin-left: 0
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .btn1{
+        margin-bottom: 25px;
+    }
+
+    .imgacc{
+        margin-left: 0;
+        height: 400px;
+    }
+
+    img{
+    max-width: 100%;
+    }
+
+    .lien_contact{
+        margin-left: 3px;
+        padding: 6px;
+    }
+
+    .p2{
+        font-size: 20px;
+    }
+
+    main{
+    margin: 120px 50px 0px 50px;
+    }
+
+      /* Menu déroulant */
+    .divlink {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: black;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        padding: 15px 0 25px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    }
+
+    .divlink.active {
+        display: flex;
+    }
+
+    .divlink li {
+        width: 100%;
+        text-align: center;
+        padding: 13px;
+    }
+
+    .divlink a {
+        margin: 0;
+        font-size: 17px;
+    }
+}
+
+
